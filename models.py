@@ -1,0 +1,8 @@
+class Photo:
+    def __init__(self, file, size_kb, author):
+        self._file = file
+        self._size_kb = size_kb
+        self._author = author
+
+    def __str__(self):
+        return f"{self._file} ({self._size_kb} КБ) - {self._author}"
