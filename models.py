@@ -1,5 +1,7 @@
 class Photo:
     def __init__(self, file, size_kb, author):
+        if not file:
+            raise ValueError("file бос болмауы керек")
         self._file = file
         self._size_kb = size_kb
         self._author = author
